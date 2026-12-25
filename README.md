@@ -1,5 +1,7 @@
 # Notflix
 
+Live: https://notflix-lilac.vercel.app
+
 Notflix is a MERN-stack study-material platform where students can discover, upload, and download lecture notes. Submitted notes are reviewed by an administrator before being published. The application also provides image-to-text OCR and authenticated real-time discussion rooms.
 
 ## What it does
@@ -83,8 +85,8 @@ Notflix is a MERN-stack study-material platform where students can discover, upl
 1. Clone the project and enter its directory.
 
    ```bash
-   git clone <your-repository-url>
-   cd <your-project-directory>
+   git clone https://github.com/iishanmakkar/notflix.git
+   cd notflix
    ```
 
 2. Install dependencies in the root, frontend, and backend directories.
